@@ -1,0 +1,973 @@
+{
+  "ok": true,
+  "frames_root": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered",
+  "states": [
+    "idle",
+    "running-right",
+    "running-left",
+    "waving",
+    "jumping",
+    "failed",
+    "waiting",
+    "running",
+    "review"
+  ],
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "state": "idle",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\idle\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12639,
+          "bbox": [
+            40,
+            33,
+            150,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 114
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\idle\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12644,
+          "bbox": [
+            41,
+            31,
+            149,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 88
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\idle\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12548,
+          "bbox": [
+            41,
+            33,
+            149,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 93
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\idle\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12408,
+          "bbox": [
+            41,
+            34,
+            149,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 91
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\idle\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12526,
+          "bbox": [
+            41,
+            34,
+            149,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 94
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\idle\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12548,
+          "bbox": [
+            41,
+            34,
+            149,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 85
+        }
+      ]
+    },
+    {
+      "state": "running-right",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-right\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11226,
+          "bbox": [
+            35,
+            33,
+            155,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 180
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-right\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10697,
+          "bbox": [
+            41,
+            34,
+            149,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 182
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-right\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10770,
+          "bbox": [
+            42,
+            34,
+            149,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 175
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-right\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10856,
+          "bbox": [
+            42,
+            33,
+            148,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 202
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-right\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11044,
+          "bbox": [
+            38,
+            34,
+            152,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 181
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-right\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10635,
+          "bbox": [
+            42,
+            34,
+            149,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 177
+        },
+        {
+          "index": 6,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-right\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10646,
+          "bbox": [
+            42,
+            33,
+            149,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 163
+        },
+        {
+          "index": 7,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-right\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10820,
+          "bbox": [
+            40,
+            34,
+            150,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 166
+        }
+      ]
+    },
+    {
+      "state": "running-left",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-left\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11228,
+          "bbox": [
+            35,
+            33,
+            156,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 157
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-left\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10675,
+          "bbox": [
+            42,
+            33,
+            149,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 168
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-left\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10507,
+          "bbox": [
+            43,
+            33,
+            148,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 135
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-left\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10754,
+          "bbox": [
+            43,
+            33,
+            148,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 160
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-left\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10913,
+          "bbox": [
+            39,
+            33,
+            152,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 206
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-left\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10459,
+          "bbox": [
+            43,
+            33,
+            148,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 156
+        },
+        {
+          "index": 6,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-left\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10486,
+          "bbox": [
+            43,
+            33,
+            148,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 161
+        },
+        {
+          "index": 7,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running-left\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10964,
+          "bbox": [
+            37,
+            34,
+            154,
+            202
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 161
+        }
+      ]
+    },
+    {
+      "state": "waving",
+      "expected_frames": 4,
+      "actual_frames": 4,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\waving\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12808,
+          "bbox": [
+            39,
+            31,
+            151,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 56
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\waving\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12887,
+          "bbox": [
+            36,
+            31,
+            154,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 48
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\waving\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12689,
+          "bbox": [
+            42,
+            31,
+            149,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 59
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\waving\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12852,
+          "bbox": [
+            39,
+            31,
+            151,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 57
+        }
+      ]
+    },
+    {
+      "state": "jumping",
+      "expected_frames": 5,
+      "actual_frames": 5,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\jumping\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12075,
+          "bbox": [
+            43,
+            36,
+            149,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 85
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\jumping\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11624,
+          "bbox": [
+            44,
+            20,
+            148,
+            185
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 73
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\jumping\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11301,
+          "bbox": [
+            44,
+            5,
+            148,
+            164
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 96
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\jumping\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11573,
+          "bbox": [
+            44,
+            18,
+            148,
+            182
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 71
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\jumping\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11993,
+          "bbox": [
+            43,
+            36,
+            149,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 84
+        }
+      ]
+    },
+    {
+      "state": "failed",
+      "expected_frames": 8,
+      "actual_frames": 8,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\failed\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12252,
+          "bbox": [
+            43,
+            33,
+            147,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 124
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\failed\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11790,
+          "bbox": [
+            39,
+            39,
+            151,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 120
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\failed\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11384,
+          "bbox": [
+            39,
+            46,
+            151,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 110
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\failed\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10930,
+          "bbox": [
+            39,
+            53,
+            151,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 131
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\failed\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 10733,
+          "bbox": [
+            39,
+            57,
+            151,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 108
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\failed\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11120,
+          "bbox": [
+            41,
+            52,
+            149,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 118
+        },
+        {
+          "index": 6,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\failed\\06.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11480,
+          "bbox": [
+            44,
+            47,
+            147,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 113
+        },
+        {
+          "index": 7,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\failed\\07.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11808,
+          "bbox": [
+            45,
+            41,
+            145,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 139
+        }
+      ]
+    },
+    {
+      "state": "waiting",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\waiting\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12114,
+          "bbox": [
+            43,
+            33,
+            147,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 87
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\waiting\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12011,
+          "bbox": [
+            43,
+            33,
+            147,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 82
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\waiting\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11969,
+          "bbox": [
+            44,
+            31,
+            146,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 74
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\waiting\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12048,
+          "bbox": [
+            45,
+            31,
+            145,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 70
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\waiting\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12132,
+          "bbox": [
+            45,
+            31,
+            145,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 82
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\waiting\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11923,
+          "bbox": [
+            44,
+            33,
+            145,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 82
+        }
+      ]
+    },
+    {
+      "state": "running",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11788,
+          "bbox": [
+            45,
+            32,
+            146,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 96
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11667,
+          "bbox": [
+            46,
+            32,
+            145,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 95
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12000,
+          "bbox": [
+            45,
+            32,
+            146,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 91
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11720,
+          "bbox": [
+            45,
+            32,
+            146,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 87
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11962,
+          "bbox": [
+            47,
+            31,
+            144,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 97
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\running\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11672,
+          "bbox": [
+            46,
+            32,
+            145,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 91
+        }
+      ]
+    },
+    {
+      "state": "review",
+      "expected_frames": 6,
+      "actual_frames": 6,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\review\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12425,
+          "bbox": [
+            42,
+            33,
+            148,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 81
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\review\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11904,
+          "bbox": [
+            40,
+            36,
+            149,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 71
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\review\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11900,
+          "bbox": [
+            40,
+            36,
+            150,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 63
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\review\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12370,
+          "bbox": [
+            44,
+            31,
+            146,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 81
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\review\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11806,
+          "bbox": [
+            42,
+            39,
+            148,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 65
+        },
+        {
+          "index": 5,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\frames-registered\\review\\05.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12313,
+          "bbox": [
+            43,
+            33,
+            147,
+            204
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 71
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "pet_6b113f695e8c8191991b302d532e147c",
+  "name": "GPT",
+  "description": "戴着金色太阳耳饰的蓝紫色小伙伴，思考时爱托腮，打招呼时会笑着挥爪。",
+  "is_custom": true,
+  "is_active": false,
+  "verified_in_pets": true,
+  "atlas_sha256": "d369bf454e13f962434b191d3d612453551549498dbdd1bfcf1eede59053b353",
+  "atlas_bytes": 2498261
+}

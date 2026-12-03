@@ -1,0 +1,97 @@
+{
+  "ok": true,
+  "frames_root": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\S.R-\u5236\u4f5c\\qa\\rows\\jumping\\frames",
+  "states": [
+    "jumping"
+  ],
+  "errors": [],
+  "warnings": [],
+  "rows": [
+    {
+      "state": "jumping",
+      "expected_frames": 5,
+      "actual_frames": 5,
+      "extraction_method": "components",
+      "ok": true,
+      "errors": [],
+      "warnings": [],
+      "frames": [
+        {
+          "index": 0,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\S.R-\u5236\u4f5c\\qa\\rows\\jumping\\frames\\jumping\\00.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11789,
+          "bbox": [
+            38,
+            50,
+            153,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 111
+        },
+        {
+          "index": 1,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\S.R-\u5236\u4f5c\\qa\\rows\\jumping\\frames\\jumping\\01.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12368,
+          "bbox": [
+            38,
+            33,
+            153,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 106
+        },
+        {
+          "index": 2,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\S.R-\u5236\u4f5c\\qa\\rows\\jumping\\frames\\jumping\\02.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11549,
+          "bbox": [
+            38,
+            5,
+            153,
+            155
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 97
+        },
+        {
+          "index": 3,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\S.R-\u5236\u4f5c\\qa\\rows\\jumping\\frames\\jumping\\03.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 12260,
+          "bbox": [
+            38,
+            26,
+            153,
+            192
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 124
+        },
+        {
+          "index": 4,
+          "file": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\S.R-\u5236\u4f5c\\qa\\rows\\jumping\\frames\\jumping\\04.png",
+          "width": 192,
+          "height": 208,
+          "nontransparent_pixels": 11727,
+          "bbox": [
+            40,
+            47,
+            151,
+            203
+          ],
+          "edge_pixels": 0,
+          "chroma_adjacent_pixels": 107
+        }
+      ]
+    }
+  ]
+}

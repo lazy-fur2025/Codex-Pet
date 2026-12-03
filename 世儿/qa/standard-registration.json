@@ -1,0 +1,632 @@
+{
+  "method": "fixed common downscale of non-jump rows to reserve jump headroom; no per-frame fitting",
+  "frames": [
+    {
+      "state": "failed",
+      "frame": "00.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        43,
+        45,
+        149,
+        205
+      ]
+    },
+    {
+      "state": "failed",
+      "frame": "01.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        41,
+        45,
+        151,
+        205
+      ]
+    },
+    {
+      "state": "failed",
+      "frame": "02.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        40,
+        48,
+        152,
+        205
+      ]
+    },
+    {
+      "state": "failed",
+      "frame": "03.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        39,
+        53,
+        153,
+        205
+      ]
+    },
+    {
+      "state": "failed",
+      "frame": "04.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        39,
+        55,
+        152,
+        205
+      ]
+    },
+    {
+      "state": "failed",
+      "frame": "05.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        40,
+        65,
+        152,
+        205
+      ]
+    },
+    {
+      "state": "failed",
+      "frame": "06.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        41,
+        53,
+        151,
+        205
+      ]
+    },
+    {
+      "state": "failed",
+      "frame": "07.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        44,
+        50,
+        148,
+        205
+      ]
+    },
+    {
+      "state": "idle",
+      "frame": "00.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        45,
+        47,
+        147,
+        206
+      ]
+    },
+    {
+      "state": "idle",
+      "frame": "01.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        45,
+        44,
+        147,
+        205
+      ]
+    },
+    {
+      "state": "idle",
+      "frame": "02.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        45,
+        47,
+        147,
+        206
+      ]
+    },
+    {
+      "state": "idle",
+      "frame": "03.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        45,
+        47,
+        147,
+        206
+      ]
+    },
+    {
+      "state": "idle",
+      "frame": "04.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        45,
+        47,
+        147,
+        206
+      ]
+    },
+    {
+      "state": "idle",
+      "frame": "05.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        45,
+        47,
+        147,
+        206
+      ]
+    },
+    {
+      "state": "jumping",
+      "frame": "00.png",
+      "shared_scale": 1.0,
+      "bbox": [
+        38,
+        50,
+        153,
+        203
+      ]
+    },
+    {
+      "state": "jumping",
+      "frame": "01.png",
+      "shared_scale": 1.0,
+      "bbox": [
+        38,
+        33,
+        153,
+        203
+      ]
+    },
+    {
+      "state": "jumping",
+      "frame": "02.png",
+      "shared_scale": 1.0,
+      "bbox": [
+        38,
+        5,
+        153,
+        155
+      ]
+    },
+    {
+      "state": "jumping",
+      "frame": "03.png",
+      "shared_scale": 1.0,
+      "bbox": [
+        38,
+        26,
+        153,
+        192
+      ]
+    },
+    {
+      "state": "jumping",
+      "frame": "04.png",
+      "shared_scale": 1.0,
+      "bbox": [
+        40,
+        47,
+        151,
+        203
+      ]
+    },
+    {
+      "state": "review",
+      "frame": "00.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        43,
+        46,
+        148,
+        206
+      ]
+    },
+    {
+      "state": "review",
+      "frame": "01.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        44,
+        46,
+        148,
+        206
+      ]
+    },
+    {
+      "state": "review",
+      "frame": "02.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        41,
+        44,
+        151,
+        206
+      ]
+    },
+    {
+      "state": "review",
+      "frame": "03.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        41,
+        45,
+        151,
+        206
+      ]
+    },
+    {
+      "state": "review",
+      "frame": "04.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        42,
+        44,
+        150,
+        206
+      ]
+    },
+    {
+      "state": "review",
+      "frame": "05.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        42,
+        45,
+        150,
+        206
+      ]
+    },
+    {
+      "state": "running",
+      "frame": "00.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        45,
+        45,
+        147,
+        206
+      ]
+    },
+    {
+      "state": "running",
+      "frame": "01.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        45,
+        44,
+        147,
+        206
+      ]
+    },
+    {
+      "state": "running",
+      "frame": "02.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        45,
+        45,
+        147,
+        206
+      ]
+    },
+    {
+      "state": "running",
+      "frame": "03.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        45,
+        44,
+        147,
+        206
+      ]
+    },
+    {
+      "state": "running",
+      "frame": "04.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        45,
+        45,
+        147,
+        206
+      ]
+    },
+    {
+      "state": "running",
+      "frame": "05.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        45,
+        44,
+        147,
+        206
+      ]
+    },
+    {
+      "state": "running-left",
+      "frame": "00.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        32,
+        46,
+        158,
+        202
+      ]
+    },
+    {
+      "state": "running-left",
+      "frame": "01.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        36,
+        46,
+        154,
+        205
+      ]
+    },
+    {
+      "state": "running-left",
+      "frame": "02.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        32,
+        46,
+        159,
+        202
+      ]
+    },
+    {
+      "state": "running-left",
+      "frame": "03.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        36,
+        46,
+        155,
+        205
+      ]
+    },
+    {
+      "state": "running-left",
+      "frame": "04.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        32,
+        46,
+        159,
+        202
+      ]
+    },
+    {
+      "state": "running-left",
+      "frame": "05.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        37,
+        46,
+        154,
+        205
+      ]
+    },
+    {
+      "state": "running-left",
+      "frame": "06.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        32,
+        46,
+        158,
+        202
+      ]
+    },
+    {
+      "state": "running-left",
+      "frame": "07.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        36,
+        46,
+        154,
+        205
+      ]
+    },
+    {
+      "state": "running-right",
+      "frame": "00.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        40,
+        47,
+        151,
+        202
+      ]
+    },
+    {
+      "state": "running-right",
+      "frame": "01.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        40,
+        47,
+        151,
+        205
+      ]
+    },
+    {
+      "state": "running-right",
+      "frame": "02.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        40,
+        45,
+        151,
+        202
+      ]
+    },
+    {
+      "state": "running-right",
+      "frame": "03.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        41,
+        46,
+        150,
+        199
+      ]
+    },
+    {
+      "state": "running-right",
+      "frame": "04.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        41,
+        47,
+        151,
+        205
+      ]
+    },
+    {
+      "state": "running-right",
+      "frame": "05.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        41,
+        47,
+        150,
+        203
+      ]
+    },
+    {
+      "state": "running-right",
+      "frame": "06.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        41,
+        46,
+        150,
+        202
+      ]
+    },
+    {
+      "state": "running-right",
+      "frame": "07.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        41,
+        47,
+        151,
+        202
+      ]
+    },
+    {
+      "state": "waiting",
+      "frame": "00.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        46,
+        48,
+        145,
+        206
+      ]
+    },
+    {
+      "state": "waiting",
+      "frame": "01.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        45,
+        44,
+        147,
+        206
+      ]
+    },
+    {
+      "state": "waiting",
+      "frame": "02.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        46,
+        48,
+        145,
+        206
+      ]
+    },
+    {
+      "state": "waiting",
+      "frame": "03.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        46,
+        48,
+        145,
+        206
+      ]
+    },
+    {
+      "state": "waiting",
+      "frame": "04.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        46,
+        48,
+        145,
+        206
+      ]
+    },
+    {
+      "state": "waiting",
+      "frame": "05.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        46,
+        48,
+        144,
+        206
+      ]
+    },
+    {
+      "state": "waving",
+      "frame": "00.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        41,
+        44,
+        151,
+        206
+      ]
+    },
+    {
+      "state": "waving",
+      "frame": "01.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        41,
+        44,
+        150,
+        206
+      ]
+    },
+    {
+      "state": "waving",
+      "frame": "02.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        41,
+        44,
+        151,
+        206
+      ]
+    },
+    {
+      "state": "waving",
+      "frame": "03.png",
+      "shared_scale": 0.8,
+      "bbox": [
+        41,
+        44,
+        151,
+        206
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "pairs": [
+    {
+      "pair": "Horizontal pair 1",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "A nose and face project to the left of the head, with gaze upward-left; B muzzle and eyes project to the right."
+    },
+    {
+      "pair": "Horizontal pair 2",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A nose lies toward the right edge of the face and head turns right; B nose and pupils face toward the left."
+    },
+    {
+      "pair": "Horizontal pair 3",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "A has a left-facing muzzle and compressed far cheek; B has a right-facing muzzle and eyes aimed right."
+    },
+    {
+      "pair": "Horizontal pair 4",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "A face is visibly turned right, nose pointing right; B nose is left of the head center, with leftward eye direction."
+    },
+    {
+      "pair": "Horizontal pair 5",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "A nose points down-left relative to crown and cheeks; B muzzle and pupils point down-right."
+    },
+    {
+      "pair": "Horizontal pair 6",
+      "A": "screen-right",
+      "B": "screen-left",
+      "reason": "Both heads pitch down; A muzzle is offset toward screen-right, while B nose and face are offset toward screen-left."
+    },
+    {
+      "pair": "Horizontal pair 7",
+      "A": "screen-left",
+      "B": "screen-right",
+      "reason": "A lowered face places the nose to the left of its crown center; B lowered face is shifted right, with the right cheek profile and gaze."
+    },
+    {
+      "pair": "Vertical pair 1",
+      "A": "up",
+      "B": "down",
+      "reason": "A chin is lifted and pupils look above the face; B head is bowed toward the tablet, eyelids and nose lowered."
+    },
+    {
+      "pair": "Vertical pair 2",
+      "A": "up",
+      "B": "down",
+      "reason": "A nose and gaze rise toward upper right with chin lifted; B crown dominates above lowered eyes and nose aimed toward tablet."
+    },
+    {
+      "pair": "Vertical pair 3",
+      "A": "down",
+      "B": "up",
+      "reason": "A eyes and muzzle angle down toward the tablet; B chin and nose lift with eyes looking upward-right."
+    },
+    {
+      "pair": "Vertical pair 4",
+      "A": "down",
+      "B": "up",
+      "reason": "A gaze and nose dip slightly below its eye line toward the tablet; B nose/chin and eye direction rise on the right-facing head."
+    },
+    {
+      "pair": "Vertical pair 5",
+      "A": "up",
+      "B": "down",
+      "reason": "A chin is raised, eyes directed upward-left; B crown is forward with pupils looking down and nose close to tablet."
+    },
+    {
+      "pair": "Vertical pair 6",
+      "A": "down",
+      "B": "up",
+      "reason": "A head bows, eyes and nose aim below face center; B upturned muzzle, lifted chin and pupils aim upward-left."
+    },
+    {
+      "pair": "Vertical pair 7",
+      "A": "down",
+      "B": "up",
+      "reason": "A leftward face tilts downward and gaze falls below horizontal; B leftward face has lifted chin and upward eye/nose direction."
+    }
+  ]
+}

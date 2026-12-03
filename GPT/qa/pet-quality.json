@@ -1,0 +1,69 @@
+{
+  "ok": true,
+  "atlas": "C:\\Users\\Lazy_furry\\Documents\\Codex\\2026-10-27\\n\\pet\\GPT\\final\\spritesheet-extended.png",
+  "encoded_bytes": 2498261,
+  "sha256": "d369bf454e13f962434b191d3d612453551549498dbdd1bfcf1eede59053b353",
+  "jump": {
+    "idle_baseline": 202,
+    "jump_baselines": [
+      202,
+      183,
+      162,
+      180,
+      202
+    ],
+    "airborne_lift_pixels": 40,
+    "landing_delta_pixels": 0
+  },
+  "look_registration": {
+    "neutral_center_x": 95.0,
+    "look_centers_x": [
+      94.0,
+      93.0,
+      90.5,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      90.0,
+      93.5,
+      93.0,
+      93.0,
+      93.0,
+      93.0,
+      94.0,
+      93.5,
+      93.5
+    ],
+    "look_widths": [
+      104,
+      102,
+      97,
+      96,
+      96,
+      96,
+      96,
+      96,
+      103,
+      102,
+      102,
+      102,
+      102,
+      102,
+      103,
+      103
+    ],
+    "maximum_center_drift_pixels": 5.0,
+    "maximum_width_ratio": 1.0833333333333333
+  },
+  "errors": [],
+  "warnings": [
+    "look direction 067.5 accepted with a reviewed warning",
+    "look direction 157.5 accepted with a reviewed warning",
+    "look direction 247.5 accepted with a reviewed warning",
+    "look direction 337.5 accepted with a reviewed warning",
+    "022.5->045 diff is a local outlier (1083 pixels vs neighbor average 744)",
+    "157.5->180 diff is a local outlier (1650 pixels vs neighbor average 936)",
+    "337.5->000 diff is a local outlier (1415 pixels vs neighbor average 646)"
+  ]
+}

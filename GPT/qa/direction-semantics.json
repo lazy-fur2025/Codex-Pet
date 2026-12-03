@@ -1,0 +1,122 @@
+{
+  "reference": "qa/direction-sheet.png",
+  "directions": [
+    {
+      "label": "000",
+      "expected": "up",
+      "observed": "up",
+      "evidence": "双瞳靠上，鼻尖在脸部中线，下颌抬起，颈部白毛露出。",
+      "verdict": "pass"
+    },
+    {
+      "label": "022.5",
+      "expected": "up-right",
+      "observed": "up with a slight rightward turn",
+      "evidence": "下颌仍然抬起，鼻尖及瞳孔向画面右侧偏，偏转比下一格小。",
+      "verdict": "pass"
+    },
+    {
+      "label": "045",
+      "expected": "up-right",
+      "observed": "up-right",
+      "evidence": "鼻尖明显右移，远侧面颊缩短，视线仍高于侧看时的眼线。",
+      "verdict": "pass"
+    },
+    {
+      "label": "067.5",
+      "expected": "up-right",
+      "observed": "right, slightly above level",
+      "evidence": "面部大部分朝右，下颌比正右那格略高。垂直分量在小尺寸下较轻。",
+      "verdict": "warning"
+    },
+    {
+      "label": "090",
+      "expected": "right",
+      "observed": "screen-right",
+      "evidence": "鼻尖靠近头部右外轮廓，双眼对着画面右沿，胸前白结和鞋子仍朝前。",
+      "verdict": "pass"
+    },
+    {
+      "label": "112.5",
+      "expected": "down-right",
+      "observed": "right with a dipped gaze",
+      "evidence": "脸朝右，额发降低，鼻尖和视线落到正右那格下方。",
+      "verdict": "pass"
+    },
+    {
+      "label": "135",
+      "expected": "down-right",
+      "observed": "down-right",
+      "evidence": "下巴收起，刘海遮着眉眼，鼻尖还在胸前白结右侧。",
+      "verdict": "pass"
+    },
+    {
+      "label": "157.5",
+      "expected": "down-right",
+      "observed": "down with a small right bias",
+      "evidence": "头部回向正面，双瞳朝下，鼻尖还略偏右。与下一格的区别主要在这点偏转。",
+      "verdict": "warning"
+    },
+    {
+      "label": "180",
+      "expected": "down",
+      "observed": "down",
+      "evidence": "额发居中而突出，鼻尖位于胸口正上方，低垂的双眼和下颌都朝鞋的方向。",
+      "verdict": "pass"
+    },
+    {
+      "label": "202.5",
+      "expected": "down-left",
+      "observed": "down with a slight left turn",
+      "evidence": "下巴依旧内收，鼻尖与两眼的位置开始偏向胸前白结的左侧。",
+      "verdict": "pass"
+    },
+    {
+      "label": "225",
+      "expected": "down-left",
+      "observed": "down-left",
+      "evidence": "鼻尖明显伸向左方，双眼下看，脸上方露出更多额发。",
+      "verdict": "pass"
+    },
+    {
+      "label": "247.5",
+      "expected": "down-left",
+      "observed": "left, slightly below level",
+      "evidence": "脸转向左边，靠近左侧的眼缘变窄，鼻尖低于正左格，下视幅度小。",
+      "verdict": "warning"
+    },
+    {
+      "label": "270",
+      "expected": "left",
+      "observed": "screen-left",
+      "evidence": "鼻尖紧挨头部左边，远侧眼收窄，主眼的目光投向左沿，鞋尖仍对着观者。",
+      "verdict": "pass"
+    },
+    {
+      "label": "292.5",
+      "expected": "up-left",
+      "observed": "left and a little upward",
+      "evidence": "保持朝左的面部偏转，鼻尖和瞳孔开始上扬，面颊下的颈部开始露出。",
+      "verdict": "pass"
+    },
+    {
+      "label": "315",
+      "expected": "up-left",
+      "observed": "up-left",
+      "evidence": "鼻尖在左，颌线抬高，白色脸颊下缘可见，双瞳抬起。",
+      "verdict": "pass"
+    },
+    {
+      "label": "337.5",
+      "expected": "up-left",
+      "observed": "mostly up, with some remaining left yaw",
+      "evidence": "下巴与瞳孔继续上移，鼻尖比上一格略靠内，仍在脸中线的左侧。回到正上方时侧向偏转较明显。",
+      "verdict": "warning"
+    }
+  ],
+  "continuity_review": [
+    "022.5 → 045：开始露出远侧面颊的转折，脚底和尾巴保持位置。",
+    "157.5 → 180：头从略右低垂回到正下方，两端都低头。",
+    "337.5 → 000：末帧还有可见的左偏，衔接时转回中线，两端都仰头。"
+  ]
+}

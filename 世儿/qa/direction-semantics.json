@@ -1,0 +1,118 @@
+{
+  "reviewer": "primary visual inspection of final encoded contact and direction sheets at native cell size",
+  "directions": [
+    {
+      "label": "000",
+      "expected": "up",
+      "verdict": "pass",
+      "observed": "Head pitched up, chin raised and purple gaze high; nose sits above neutral position.",
+      "evidence": "Broad white chin is exposed; pupils and nose aim toward top while torso remains frontal."
+    },
+    {
+      "label": "022.5",
+      "expected": "up-right",
+      "verdict": "pass",
+      "observed": "Chin remains raised with slight screen-right head turn and elevated eyes.",
+      "evidence": "Nose shifts right of frontal center; upward pitch retains visible chin."
+    },
+    {
+      "label": "045",
+      "expected": "up-right",
+      "verdict": "pass",
+      "observed": "Head and muzzle aim diagonally upper right.",
+      "evidence": "Facial plane turns right, eye line and nose lifted."
+    },
+    {
+      "label": "067.5",
+      "expected": "up-right",
+      "verdict": "warning",
+      "observed": "Mostly rightward head turn with mild upward pitch.",
+      "evidence": "Nose is clearly to screen-right; lifted chin gives a subtle upward axis, similar to preceding pose."
+    },
+    {
+      "label": "090",
+      "expected": "right",
+      "verdict": "pass",
+      "observed": "Three-quarter head turned screen-right at level pitch.",
+      "evidence": "Nose and both irises displaced right relative to crown, feet and tablet stay fixed."
+    },
+    {
+      "label": "112.5",
+      "expected": "down-right",
+      "verdict": "warning",
+      "observed": "Rightward turn with slight downward head pitch.",
+      "evidence": "Nose stays right; lowered chin/eye line begins descent toward tablet, vertical cue is subtle."
+    },
+    {
+      "label": "135",
+      "expected": "down-right",
+      "verdict": "pass",
+      "observed": "Lowered head turned toward lower right.",
+      "evidence": "Crown occupies more of face top; nose and gaze lie lower and to right."
+    },
+    {
+      "label": "157.5",
+      "expected": "down-right",
+      "verdict": "pass",
+      "observed": "Head nearly downward, retaining rightward facial offset.",
+      "evidence": "Chin tucked close to tablet; purple eyes and nose remain on right side of head."
+    },
+    {
+      "label": "180",
+      "expected": "down",
+      "verdict": "pass",
+      "observed": "Frontal head bowed toward tablet.",
+      "evidence": "Both eye shapes flattened by down pitch; nose lowered near tablet top; no lateral turn."
+    },
+    {
+      "label": "202.5",
+      "expected": "down-left",
+      "verdict": "warning",
+      "observed": "Bowed head with small leftward facial shift.",
+      "evidence": "Nose remains low; muzzle is slightly left of crown, subtle horizontal axis."
+    },
+    {
+      "label": "225",
+      "expected": "down-left",
+      "verdict": "pass",
+      "observed": "Downward and leftward head turn.",
+      "evidence": "Nose left of head center; chin tucked and eye line low near tablet."
+    },
+    {
+      "label": "247.5",
+      "expected": "down-left",
+      "verdict": "warning",
+      "observed": "Head turned left with mild downward pitch.",
+      "evidence": "Nose and iris clearly screen-left; low chin compared with level left anchor supplies subtle vertical cue."
+    },
+    {
+      "label": "270",
+      "expected": "left",
+      "verdict": "pass",
+      "observed": "Level three-quarter turn to screen-left.",
+      "evidence": "Nose/muzzle and purple irises lie to screen-left of crown; body remains frontal."
+    },
+    {
+      "label": "292.5",
+      "expected": "up-left",
+      "verdict": "warning",
+      "observed": "Leftward turn beginning upward pitch.",
+      "evidence": "Nose left of head center; chin lifts and eye line rises, mild vertical cue."
+    },
+    {
+      "label": "315",
+      "expected": "up-left",
+      "verdict": "pass",
+      "observed": "Chin lifted with clearly leftward gaze.",
+      "evidence": "White chin exposed below raised muzzle; nose and pupils upper-left of neutral facial location."
+    },
+    {
+      "label": "337.5",
+      "expected": "up-left",
+      "verdict": "warning",
+      "observed": "Nearly up-facing head with slight leftward turn.",
+      "evidence": "Chin strongly raised, nose/pupils high and slightly left; loop closure to000 has a modest shape change but no body drift or reversed gaze."
+    }
+  ],
+  "continuity_review": "337.5->000 flagged by pixel difference. Inspected both final cells: same planted feet, tablet and tail, same apparent size, head progresses from upper-left to up. Difference is head yaw/cheek silhouette, no clipping, wrong quadrant or whole-body jump."
+}

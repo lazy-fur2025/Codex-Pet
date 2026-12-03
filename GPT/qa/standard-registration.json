@@ -1,0 +1,83 @@
+[
+  {
+    "state": "idle",
+    "scale": 0.8601036269430051,
+    "ground": 202,
+    "offset": [
+      13,
+      28
+    ]
+  },
+  {
+    "state": "running-right",
+    "scale": 0.8601036269430051,
+    "ground": 202,
+    "offset": [
+      13,
+      29
+    ]
+  },
+  {
+    "state": "running-left",
+    "scale": 0.8601036269430051,
+    "ground": 202,
+    "offset": [
+      13,
+      29
+    ]
+  },
+  {
+    "state": "waving",
+    "scale": 0.8601036269430051,
+    "ground": 202,
+    "offset": [
+      13,
+      28
+    ]
+  },
+  {
+    "state": "jumping",
+    "scale": 1.0,
+    "ground": 202,
+    "offset": [
+      0,
+      0
+    ]
+  },
+  {
+    "state": "failed",
+    "scale": 0.8601036269430051,
+    "ground": 202,
+    "offset": [
+      13,
+      29
+    ]
+  },
+  {
+    "state": "waiting",
+    "scale": 0.8601036269430051,
+    "ground": 202,
+    "offset": [
+      13,
+      28
+    ]
+  },
+  {
+    "state": "running",
+    "scale": 0.8601036269430051,
+    "ground": 202,
+    "offset": [
+      13,
+      28
+    ]
+  },
+  {
+    "state": "review",
+    "scale": 0.8601036269430051,
+    "ground": 202,
+    "offset": [
+      13,
+      28
+    ]
+  }
+]

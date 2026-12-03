@@ -1,0 +1,18 @@
+{
+  "pairs": [
+    {"pair":"Horizontal pair 1","A":"screen-left","B":"screen-right","reason":"A's nose and raised muzzle aim left; B's nose and visible muzzle aim right."},
+    {"pair":"Horizontal pair 2","A":"screen-right","B":"screen-left","reason":"A's face projects right with the far eye compressed; B's muzzle projects left."},
+    {"pair":"Horizontal pair 3","A":"screen-left","B":"screen-right","reason":"A shows a left-pointing muzzle and leftward eye direction; B shows the reverse rightward facial turn."},
+    {"pair":"Horizontal pair 4","A":"screen-right","B":"screen-left","reason":"A's low-set nose is on the right side of the face; B's nose and muzzle extend left."},
+    {"pair":"Horizontal pair 5","A":"screen-left","B":"screen-right","reason":"A's muzzle and eye placement favor left; B's muzzle and pupils favor right."},
+    {"pair":"Horizontal pair 6","A":"screen-right","B":"screen-left","reason":"Both heads tilt down; A's nose is shifted right beneath the eyes, while B's nose shifts left."},
+    {"pair":"Horizontal pair 7","A":"screen-left","B":"screen-right","reason":"Both faces are lowered; A's muzzle shifts left and B's muzzle shifts right."},
+    {"pair":"Vertical pair 1","A":"up","B":"down","reason":"A has a lifted chin and high upward-facing eyes; B's chin tucks down with eyes low beneath a prominent crown."},
+    {"pair":"Vertical pair 2","A":"up","B":"down","reason":"A raises its muzzle and looks upward; B lowers its face toward the controller."},
+    {"pair":"Vertical pair 3","A":"down","B":"up","reason":"A's chin sits low near the collar and its gaze lowers; B lifts its nose with more underside of the muzzle visible."},
+    {"pair":"Vertical pair 4","A":"down","B":"up","reason":"A has a modest downward head pitch and lowered eyes; B has a lifted muzzle and upward gaze."},
+    {"pair":"Vertical pair 5","A":"up","B":"down","reason":"A's nose and chin lift toward the upper left; B's forehead dominates above low-set eyes and a tucked chin."},
+    {"pair":"Vertical pair 6","A":"down","B":"up","reason":"A's face points down toward its hands; B raises its nose and chin with its gaze upward."},
+    {"pair":"Vertical pair 7","A":"down","B":"up","reason":"A's head has a slight downward pitch with the muzzle closer to the collar; B's muzzle and eye line angle upward."}
+  ]
+}
